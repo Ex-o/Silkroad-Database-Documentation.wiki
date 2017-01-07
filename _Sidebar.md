@@ -1,10 +1,10 @@
 * Home
-* SHARD
+* Shard Database
     * RefTables
     * Stored Procedures
     * Misc
-* ACCOUNT
+* Account Database
     * Certification
     * User
     * Misc
-* LOG
+* Log Database
