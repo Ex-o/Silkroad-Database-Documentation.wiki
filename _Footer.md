@@ -1,0 +1,1 @@
+This Wiki is only for educational purposes. This is not for teaching SQL. Basic knowledge is required.
