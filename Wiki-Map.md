@@ -1,4 +1,0 @@
-* Home
-* SHARD
-* ACCOUNT
-* LOG
