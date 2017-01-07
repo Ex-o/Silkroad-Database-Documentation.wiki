@@ -1,5 +1,5 @@
 * Home
 * SHARD
-    1. First Subitem
+    * First Subitem
 * ACCOUNT
 * LOG
