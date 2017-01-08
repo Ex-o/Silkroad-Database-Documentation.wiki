@@ -1,4 +1,4 @@
-#Welcome to the Silkroad-Database-Documentation wiki!
+#Aim
 
 This Wiki is just explanatory aiming to give you a moderate understanding of the databases' structure and linking. I don't own the database nor have I designed it or contributed to its development in anyway.
 
